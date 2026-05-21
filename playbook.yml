@@ -1,0 +1,7 @@
+---
+- name: Запуск роли из нашей новой коллекции
+  hosts: localhost
+  gather_facts: false
+
+  roles:
+    - name: my_own_namespace.yandex_cloud_elk.file_creator

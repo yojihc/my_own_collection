@@ -1,0 +1,6 @@
+---
+# tasks file for file_creator role
+- name: Создать файл с помощью кастомного модуля из коллекции
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ module_file_path }}"
+    content: "{{ module_file_content }}"

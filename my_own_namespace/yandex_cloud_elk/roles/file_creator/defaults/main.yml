@@ -1,0 +1,4 @@
+---
+# defaults file for file_creator role
+module_file_path: "/tmp/role_default_file.txt"
+module_file_content: "Этот контент прописан в defaults роли коллекции!"
